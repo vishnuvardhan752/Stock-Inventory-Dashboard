@@ -1,0 +1,59 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f5f5f5;
+}
+
+header {
+  background: #333;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+.container {
+  padding: 20px;
+}
+
+.form input {
+  margin: 5px;
+  padding: 8px;
+}
+
+.form button {
+  padding: 8px 15px;
+  background: green;
+  color: white;
+  border: none;
+}
+
+.stock-value-box {
+  margin: 20px 0;
+  padding: 10px;
+  background: lightblue;
+  font-weight: bold;
+}
+
+table {
+  width: 100%;
+  background: white;
+}
+
+th {
+  background: #444;
+  color: white;
+}
+
+td, th {
+  padding: 10px;
+  text-align: center;
+}
+
+.badge {
+  padding: 4px 10px;
+  border-radius: 10px;
+}
+
+.in-stock { background: lightgreen; }
+.low-stock { background: orange; }
+.out-stock { background: red; color: white; }

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inventory Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+  <h1>Inventory Dashboard</h1>
+</header>
+
+<div class="container">
+
+  <!-- FORM -->
+  <div class="form">
+    <input type="text" id="name" placeholder="Product Name">
+    <input type="text" id="category" placeholder="Category">
+    <input type="number" id="quantity" placeholder="Quantity">
+    <input type="number" id="price" placeholder="Price">
+    <input type="text" id="supplier" placeholder="Supplier">
+    <button onclick="addProduct()">Add</button>
+  </div>
+
+  <!-- TOTAL STOCK VALUE -->
+  <div class="stock-value-box">
+    <h2>Total Stock Value: ₹<span id="totalValue">0</span></h2>
+  </div>
+
+  <!-- TABLE -->
+  <div class="table-box">
+    <table border="1">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Category</th>
+          <th>Quantity</th>
+          <th>Status</th>
+          <th>Price</th>
+          <th>Supplier</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+
+      <tbody id="productTable">
+
+        <!-- SAMPLE DATA (same as database) -->
+
+        <tr>
+          <td>Wireless Mouse</td>
+          <td>Electronics</td>
+          <td>42</td>
+          <td><span class="badge in-stock">In Stock</span></td>
+          <td>₹899</td>
+          <td>Logitech</td>
+          <td><button>Delete</button></td>
+        </tr>
+
+        <tr>
+          <td>USB-C Hub</td>
+          <td>Electronics</td>
+          <td>7</td>
+          <td><span class="badge low-stock">Low Stock</span></td>
+          <td>₹1499</td>
+          <td>Amazon Basics</td>
+          <td><button>Delete</button></td>
+        </tr>
+
+        <tr>
+          <td>A4 Paper Pack</td>
+          <td>Stationery</td>
+          <td>180</td>
+          <td><span class="badge in-stock">In Stock</span></td>
+          <td>₹280</td>
+          <td>JK Paper</td>
+          <td><button>Delete</button></td>
+        </tr>
+
+        <tr>
+          <td>Ballpoint Pen Box</td>
+          <td>Stationery</td>
+          <td>4</td>
+          <td><span class="badge low-stock">Low Stock</span></td>
+          <td>₹120</td>
+          <td>Cello</td>
+          <td><button>Delete</button></td>
+        </tr>
+
+        <tr>
+          <td>Copper Wire Roll</td>
+          <td>Raw Materials</td>
+          <td>0</td>
+          <td><span class="badge out-stock">Out of Stock</span></td>
+          <td>₹320</td>
+          <td>Tata Metals</td>
+          <td><button>Delete</button></td>
+        </tr>
+
+        <tr>
+          <td>Office Chair</td>
+          <td>Furniture</td>
+          <td>11</td>
+          <td><span class="badge in-stock">In Stock</span></td>
+          <td>₹8500</td>
+          <td>Nilkamal</td>
+          <td><button>Delete</button></td>
+        </tr>
+
+      </tbody>
+    </table>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
